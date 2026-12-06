@@ -16,6 +16,9 @@ export const regions = {
   FF9B4CB0: 'Qudsor Void',
   F7EBFD23: 'Gumita Nebula',
   FE388B4E: 'Jajaja Cluster',
+  F6EC0D25: 'Satseb Fringe',
+  F8EC0D25: 'Ictorew',
+  F7EC1D25: 'Imhotepi Expansion',
 } as const;
 
 export const galaxies = {
@@ -36,4 +39,7 @@ export const galaxies = {
   FF9B4CB0: 'Eissentam',
   F7EBFD23: 'Euclid',
   FE388B4E: 'Budullangr',
+  F6EC0D25: 'Euclid',
+  F8EC0D25: 'Euclid',
+  F7EC1D25: 'Euclid',
 } as const;

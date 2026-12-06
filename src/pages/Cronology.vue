@@ -88,6 +88,13 @@ const events = ref<TimelineEvent[]>([
   // Web Updates
 
   {
+    title: '1.3.0',
+    date: '06 / 12 / 2026',
+    description:
+      'Se han actualizado diversas dependencias de la web y se han añadido nuevas regiones a la lista de regiones de la RSS.',
+    category: 'Web',
+  },
+  {
     title: '1.2.363',
     date: '25 / 09 / 2026',
     description:

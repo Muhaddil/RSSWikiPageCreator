@@ -6,7 +6,7 @@ import Checkbox from 'primevue/checkbox';
 import Button from 'primevue/button';
 import InputText from 'primevue/inputtext';
 import Textarea from 'primevue/textarea';
-import Dropdown from 'primevue/dropdown';
+import Select from 'primevue/select';
 import { useToast, POSITION } from 'vue-toastification';
 import Rating from 'primevue/rating';
 
@@ -417,7 +417,7 @@ onUnmounted(() => {
 
                 <div class="form-group">
                   <label>{{ t.form.feedbackType }}</label>
-                  <Dropdown
+                  <Select
                     v-model="formData.feedbackType"
                     :options="feedbackTypes"
                     optionLabel="name"
@@ -491,8 +491,7 @@ onUnmounted(() => {
           </template>
           <p class="panel-content">
             {{ t.accessText }}<br /><br />
-            <span class="security-level">{{ t.securityLevel }}</span
-            ><br />
+            <span class="security-level">{{ t.securityLevel }}</span><br />
             {{ t.systemUpdate }}
           </p>
         </Panel>

@@ -3,7 +3,7 @@ import { ref, onMounted, watch, computed } from 'vue';
 import Card from 'primevue/card';
 import Tag from 'primevue/tag';
 import Panel from 'primevue/panel';
-import Dropdown from 'primevue/dropdown';
+import Select from 'primevue/select';
 import InputText from 'primevue/inputtext';
 import Button from 'primevue/button';
 import ScrollToTop from '@/components/ScrollToTop.vue';
@@ -526,7 +526,7 @@ function getGlyphs(coordinates: string): string {
                   <i class="pi pi-globe mr-1"></i>
                   Galaxia:
                 </label>
-                <Dropdown
+                <Select
                   v-model="filterGalaxy"
                   :options="uniqueGalaxies"
                   placeholder="Todas las galaxias"
@@ -539,7 +539,7 @@ function getGlyphs(coordinates: string): string {
                   <i class="pi pi-map-marker mr-1"></i>
                   Región:
                 </label>
-                <Dropdown
+                <Select
                   v-model="filterRegion"
                   :options="uniqueRegions"
                   placeholder="Todas las regiones"
@@ -579,7 +579,7 @@ function getGlyphs(coordinates: string): string {
                 </div>
                 <div class="filter-field">
                   <label class="filter-label">Recursos predefinidos:</label>
-                  <Dropdown
+                  <Select
                     v-model="selectedWikiOption"
                     filter
                     :options="wikiSearchOptionsSpanish"

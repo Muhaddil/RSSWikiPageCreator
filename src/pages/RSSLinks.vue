@@ -256,8 +256,7 @@ onMounted(() => {
           </template>
           <p class="panel-content">
             {{ t.accessText }}<br /><br />
-            <span class="security-level">{{ t.securityLevel }}</span
-            ><br />
+            <span class="security-level">{{ t.securityLevel }}</span><br />
             {{ t.systemUpdate }}
           </p>
         </Panel>

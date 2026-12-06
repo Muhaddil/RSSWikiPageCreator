@@ -5,7 +5,7 @@ import Tag from 'primevue/tag';
 import Panel from 'primevue/panel';
 import ScrollToTop from '@/components/ScrollToTop.vue';
 import Paginator from 'primevue/paginator';
-import Dropdown from 'primevue/dropdown';
+import Select from 'primevue/select';
 import { fetchCensusData, fetchBaseImageUrls } from '@/api/api';
 import type { CensusQueryData, ImageUrls } from '@/api/api';
 import InputText from 'primevue/inputtext';
@@ -279,7 +279,7 @@ const onRowsChange = () => {
                 <i class="pi pi-th-large mr-2"></i>
                 Elementos:
               </label>
-              <Dropdown
+              <Select
                 v-model="rows"
                 :options="rowsOptions"
                 optionLabel="label"

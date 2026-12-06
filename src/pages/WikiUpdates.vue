@@ -4,7 +4,7 @@ import Card from 'primevue/card';
 import Tag from 'primevue/tag';
 import Panel from 'primevue/panel';
 import InputText from 'primevue/inputtext';
-import Dropdown from 'primevue/dropdown';
+import Select from 'primevue/select';
 import ScrollToTop from '@/components/ScrollToTop.vue';
 
 interface WikiUpdate {
@@ -166,7 +166,7 @@ const formatDateSpanish = (timestamp: string) => {
           <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
             <div>
               <label class="block mb-6 text-stellar-blue font-medium">Resultados:</label>
-              <Dropdown
+              <Select
                 v-model="maxResults"
                 :options="maxResultsOptions"
                 optionLabel="label"
