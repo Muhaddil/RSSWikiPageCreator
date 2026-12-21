@@ -88,6 +88,9 @@ const allowedNames = [
   'Emcalh Nebula',
   'Gumita Nebula',
   'Jajaja Cluster',
+  'Satseb Fringe',
+  'Ictorew',
+  'Imhotepi Expansion',
 ];
 
 const regionTranslations: Record<string, string> = {
@@ -108,6 +111,9 @@ const regionTranslations: Record<string, string> = {
   'Emcalh Nebula': 'Nebulosa de Emcalh',
   'Gumita Nebula': 'Nebulosa de Gumita',
   'Jajaja Cluster': 'Cúmulo de Jajaja',
+  'Satseb Fringe': 'Frontera de Satseb',
+  Ictorew: 'Ictorew',
+  'Imhotepi Expansion': 'Expansión de Imhotepi',
 };
 
 const regionGlyphsMap: Record<string, string> = {
@@ -127,6 +133,10 @@ const regionGlyphsMap: Record<string, string> = {
   'Uhcheimri Void': '00EAFBF21696',
   Skitco: '00F30266CF95',
   'Gumita Nebula': '140FF7EBFD23',
+  'Jajaja Cluster': '1104FE388B4E',
+  'Satseb Fringe': '1416F6EC0D25',
+  Ictorew: '1424F8EC0D25',
+  'Imhotepi Expansion': '1407F7EC1D25',
 };
 
 const itemNameTranslations: Record<string, string> = {
