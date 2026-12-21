@@ -1,0 +1,286 @@
+{
+  "regions": [
+    {
+      "Coordinates": "0523:0077:06BC:xxxx",
+      "Galaxy": "Euclid",
+      "Quadrant": "Alpha",
+      "Civilized": "Royal Space Society",
+      "Region": "Areyas",
+      "imageUrl": {
+        "panel": "https://static.wikia.nocookie.net/nomanssky_gamepedia/images/c/cf/RegionAreyas001.jpg",
+        "modal": "https://static.wikia.nocookie.net/nomanssky_gamepedia/images/c/cf/RegionAreyas001.jpg/"
+      },
+      "stats": null,
+      "statsLoaded": false,
+      "statsLoading": false
+    },
+    {
+      "Coordinates": "0523:0076:06C0:xxxx",
+      "Galaxy": "Euclid",
+      "Quadrant": "Alpha",
+      "Civilized": "Royal Space Society",
+      "Region": "Becheeth Sector",
+      "imageUrl": {
+        "panel": "https://static.wikia.nocookie.net/nomanssky_gamepedia/images/d/d7/Mapa_Galactico_RSS_Dixiexh.jpg",
+        "modal": "https://static.wikia.nocookie.net/nomanssky_gamepedia/images/d/d7/Mapa_Galactico_RSS_Dixiexh.jpg/"
+      },
+      "stats": null,
+      "statsLoaded": false,
+      "statsLoading": false
+    },
+    {
+      "Coordinates": "040F:007D:0233:xxxx",
+      "Galaxy": "Euclid",
+      "Quadrant": "Alpha",
+      "Civilized": "Royal Space Society",
+      "Region": "Eighba Fringe",
+      "imageUrl": {
+        "panel": "https://static.wikia.nocookie.net/nomanssky_gamepedia/images/1/1f/Eighba_Fringe.png",
+        "modal": "https://static.wikia.nocookie.net/nomanssky_gamepedia/images/1/1f/Eighba_Fringe.png/"
+      },
+      "stats": null,
+      "statsLoaded": false,
+      "statsLoading": false
+    },
+    {
+      "Coordinates": "0ED7:0078:0783:xxxx",
+      "Galaxy": "Euclid",
+      "Quadrant": "Beta",
+      "Civilized": "Royal Space Society",
+      "Region": "Emcalh Nebula",
+      "imageUrl": {
+        "panel": "https://static.wikia.nocookie.net/nomanssky_gamepedia/images/e/ea/Okubak-Sha_VII-2.png",
+        "modal": "https://static.wikia.nocookie.net/nomanssky_gamepedia/images/e/ea/Okubak-Sha_VII-2.png/"
+      },
+      "stats": null,
+      "statsLoaded": false,
+      "statsLoading": false
+    },
+    {
+      "Coordinates": "0522:0076:06BE:xxxx",
+      "Galaxy": "Euclid",
+      "Quadrant": "Alpha",
+      "Civilized": "Royal Space Society",
+      "Region": "Gumita Nebula",
+      "imageUrl": {
+        "panel": "https://static.wikia.nocookie.net/nomanssky_gamepedia/images/c/c4/RSSNedrettIltar2.png",
+        "modal": "https://static.wikia.nocookie.net/nomanssky_gamepedia/images/c/c4/RSSNedrettIltar2.png/"
+      },
+      "stats": null,
+      "statsLoaded": false,
+      "statsLoading": false
+    },
+    {
+      "Coordinates": "0524:0077:06BF:xxxx",
+      "Galaxy": "Euclid",
+      "Quadrant": "Alpha",
+      "Civilized": "Royal Space Society",
+      "Region": "Ictorew",
+      "imageUrl": {
+        "panel": "https://static.wikia.nocookie.net/nomanssky_gamepedia/images/0/07/Ictorew001.jpg",
+        "modal": "https://static.wikia.nocookie.net/nomanssky_gamepedia/images/0/07/Ictorew001.jpg/"
+      },
+      "stats": null,
+      "statsLoaded": false,
+      "statsLoading": false
+    },
+    {
+      "Coordinates": "0524:0076:06C0:xxxx",
+      "Galaxy": "Euclid",
+      "Quadrant": "Alpha",
+      "Civilized": "Royal Space Society",
+      "Region": "Imhotepi Expansion",
+      "imageUrl": {
+        "panel": "https://static.wikia.nocookie.net/nomanssky_gamepedia/images/8/87/RSSImhotepi001.jpg",
+        "modal": "https://static.wikia.nocookie.net/nomanssky_gamepedia/images/8/87/RSSImhotepi001.jpg/"
+      },
+      "stats": null,
+      "statsLoaded": false,
+      "statsLoading": false
+    },
+    {
+      "Coordinates": "034D:007D:0B87:xxxx",
+      "Galaxy": "Budullangr",
+      "Quadrant": "Gamma",
+      "Civilized": "Royal Space Society",
+      "Region": "Jajaja Cluster",
+      "imageUrl": {
+        "panel": "https://static.wikia.nocookie.net/nomanssky_gamepedia/images/e/e6/JajajaCluster.jpg",
+        "modal": "https://static.wikia.nocookie.net/nomanssky_gamepedia/images/e/e6/JajajaCluster.jpg/"
+      },
+      "stats": null,
+      "statsLoaded": false,
+      "statsLoading": false
+    },
+    {
+      "Coordinates": "0524:0076:06BE:xxxx",
+      "Galaxy": "Euclid",
+      "Quadrant": "Alpha",
+      "Civilized": "Royal Space Society",
+      "Region": "Jiessl Shallows",
+      "imageUrl": {
+        "panel": "https://static.wikia.nocookie.net/nomanssky_gamepedia/images/2/29/RSSJiesslShallows.jpg",
+        "modal": "https://static.wikia.nocookie.net/nomanssky_gamepedia/images/2/29/RSSJiesslShallows.jpg/"
+      },
+      "stats": null,
+      "statsLoaded": false,
+      "statsLoading": false
+    },
+    {
+      "Coordinates": "0522:0075:06BF:xxxx",
+      "Galaxy": "Euclid",
+      "Quadrant": "Alpha",
+      "Civilized": "Royal Space Society",
+      "Region": "Juhalbe Cluster",
+      "imageUrl": {
+        "panel": "https://static.wikia.nocookie.net/nomanssky_gamepedia/images/a/aa/Juhalbe_Cluster.png",
+        "modal": "https://static.wikia.nocookie.net/nomanssky_gamepedia/images/a/aa/Juhalbe_Cluster.png/"
+      },
+      "stats": null,
+      "statsLoaded": false,
+      "statsLoading": false
+    },
+    {
+      "Coordinates": "0395:0089:02EA:xxxx",
+      "Galaxy": "Euclid",
+      "Quadrant": "Alpha",
+      "Civilized": "Royal Space Society",
+      "Region": "Larinar Boundary",
+      "imageUrl": {
+        "panel": "https://static.wikia.nocookie.net/nomanssky_gamepedia/images/d/dc/No_Man%27s_Sky_Screenshot_2024.02.29_-_20.11.40.95.png",
+        "modal": "https://static.wikia.nocookie.net/nomanssky_gamepedia/images/d/dc/No_Man%27s_Sky_Screenshot_2024.02.29_-_20.11.40.95.png/"
+      },
+      "stats": null,
+      "statsLoaded": false,
+      "statsLoading": false
+    },
+    {
+      "Coordinates": "04AF:007E:01B3:xxxx",
+      "Galaxy": "Eissentam",
+      "Quadrant": "Alpha",
+      "Civilized": "Royal Space Society",
+      "Region": "Qudsor Void",
+      "imageUrl": {
+        "panel": "https://static.wikia.nocookie.net/nomanssky_gamepedia/images/5/5c/Qudsor-Void.png",
+        "modal": "https://static.wikia.nocookie.net/nomanssky_gamepedia/images/5/5c/Qudsor-Void.png/"
+      },
+      "stats": null,
+      "statsLoaded": false,
+      "statsLoading": false
+    },
+    {
+      "Coordinates": "0524:0075:06BF:xxxx",
+      "Galaxy": "Euclid",
+      "Quadrant": "Alpha",
+      "Civilized": "Royal Space Society",
+      "Region": "Satseb Fringe",
+      "imageUrl": {
+        "panel": "https://static.wikia.nocookie.net/nomanssky_gamepedia/images/1/17/SatsetbFringe001.jpg",
+        "modal": "https://static.wikia.nocookie.net/nomanssky_gamepedia/images/1/17/SatsetbFringe001.jpg/"
+      },
+      "stats": null,
+      "statsLoaded": false,
+      "statsLoading": false
+    },
+    {
+      "Coordinates": "050F:008D:06C6:xxxx",
+      "Galaxy": "Euclid",
+      "Quadrant": "Alpha",
+      "Civilized": "Royal Space Society",
+      "Region": "Sea of Ticrops",
+      "imageUrl": {
+        "panel": "https://static.wikia.nocookie.net/nomanssky_gamepedia/images/a/af/SeaofTicrops.jpg",
+        "modal": "https://static.wikia.nocookie.net/nomanssky_gamepedia/images/a/af/SeaofTicrops.jpg/"
+      },
+      "stats": null,
+      "statsLoaded": false,
+      "statsLoading": false
+    },
+    {
+      "Coordinates": "0794:0081:0E6B:xxxx",
+      "Galaxy": "Hilbert Dimension",
+      "Quadrant": "Gamma",
+      "Civilized": "Royal Space Society",
+      "Region": "Skitco",
+      "imageUrl": {
+        "panel": "https://static.wikia.nocookie.net/nomanssky_gamepedia/images/6/65/Skitco.png",
+        "modal": "https://static.wikia.nocookie.net/nomanssky_gamepedia/images/6/65/Skitco.png/"
+      },
+      "stats": null,
+      "statsLoaded": false,
+      "statsLoading": false
+    },
+    {
+      "Coordinates": "0523:0076:06BE:xxxx",
+      "Galaxy": "Euclid",
+      "Quadrant": "Alpha",
+      "Civilized": "Royal Space Society",
+      "Region": "Udrupi Shallows",
+      "imageUrl": {
+        "panel": "https://static.wikia.nocookie.net/nomanssky_gamepedia/images/3/30/No_Man%27s_Sky_Screenshot_2024.01.12_-_23.29.10.94.png",
+        "modal": "https://static.wikia.nocookie.net/nomanssky_gamepedia/images/3/30/No_Man%27s_Sky_Screenshot_2024.01.12_-_23.29.10.94.png/"
+      },
+      "stats": null,
+      "statsLoaded": false,
+      "statsLoading": false
+    },
+    {
+      "Coordinates": "0523:0076:06BF:xxxx",
+      "Galaxy": "Euclid",
+      "Quadrant": "Alpha",
+      "Civilized": "Royal Space Society",
+      "Region": "Uekenbe Shallows",
+      "imageUrl": {
+        "panel": "https://static.wikia.nocookie.net/nomanssky_gamepedia/images/9/96/Uekenbe_Shallows.jpg",
+        "modal": "https://static.wikia.nocookie.net/nomanssky_gamepedia/images/9/96/Uekenbe_Shallows.jpg/"
+      },
+      "stats": null,
+      "statsLoaded": false,
+      "statsLoading": false
+    },
+    {
+      "Coordinates": "0E95:007A:0720:xxxx",
+      "Galaxy": "Eissentam",
+      "Quadrant": "Beta",
+      "Civilized": "Royal Space Society",
+      "Region": "Uhcheimri Void",
+      "imageUrl": {
+        "panel": "https://static.wikia.nocookie.net/nomanssky_gamepedia/images/3/37/20231216150010_1.jpg",
+        "modal": "https://static.wikia.nocookie.net/nomanssky_gamepedia/images/3/37/20231216150010_1.jpg/"
+      },
+      "stats": null,
+      "statsLoaded": false,
+      "statsLoading": false
+    },
+    {
+      "Coordinates": "01AF:0082:0AFD:xxxx",
+      "Galaxy": "Euclid",
+      "Quadrant": "Gamma",
+      "Civilized": "Royal Space Society",
+      "Region": "Uklots Shallows",
+      "imageUrl": {
+        "panel": "https://static.wikia.nocookie.net/nomanssky_gamepedia/images/c/c6/20210603233858_1.jpg",
+        "modal": "https://static.wikia.nocookie.net/nomanssky_gamepedia/images/c/c6/20210603233858_1.jpg/"
+      },
+      "stats": null,
+      "statsLoaded": false,
+      "statsLoading": false
+    },
+    {
+      "Coordinates": "0524:0076:06BF:xxxx",
+      "Galaxy": "Euclid",
+      "Quadrant": "Alpha",
+      "Civilized": "Royal Space Society",
+      "Region": "Xecroften",
+      "imageUrl": {
+        "panel": "https://static.wikia.nocookie.net/nomanssky_gamepedia/images/b/b9/Sxp.lacili-latof.mg.png",
+        "modal": "https://static.wikia.nocookie.net/nomanssky_gamepedia/images/b/b9/Sxp.lacili-latof.mg.png/"
+      },
+      "stats": null,
+      "statsLoaded": false,
+      "statsLoading": false
+    }
+  ],
+  "timestamp": 1797844845609,
+  "version": "1.1"
+}
