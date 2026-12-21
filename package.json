@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "preload-regions": "node scripts/preload-regions.mjs",
     "build": "node scripts/generate-sitemap.js && vue-tsc && vite build",
     "buildapp": "vue-tsc && vite build",
     "preview": "vite preview",

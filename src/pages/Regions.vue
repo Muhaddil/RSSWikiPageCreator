@@ -331,6 +331,27 @@ const loadCacheFromStorage = async (): Promise<ExtendedRegionsQueryData[] | null
   return null;
 };
 
+const loadRegionsFromJsonCache = async (): Promise<ExtendedRegionsQueryData[] | null> => {
+  try {
+    const response = await fetch('/regions-cache.json');
+    if (!response.ok) {
+      console.log('ℹ️ No hay archivo regions-cache.json disponible');
+      return null;
+    }
+    const cacheData = await response.json();
+
+    if (cacheData.version === '1.1') {
+      await saveCacheToStorage(cacheData.regions);
+      return cacheData.regions;
+    } else {
+      console.log('⚠️ regions-cache.json expirado o versión antigua, recargando desde API...');
+    }
+  } catch (err) {
+    console.log('ℹ️ No se pudo cargar regions-cache.json:', err);
+  }
+  return null;
+};
+
 const updateProgress = (current: number, total: number, status: string) => {
   const percentage = total > 0 ? Math.round((current / total) * 100) : 0;
   const remaining = total - current;
@@ -347,6 +368,15 @@ const updateProgress = (current: number, total: number, status: string) => {
 
 const loadRegionsProgressive = async () => {
   try {
+    const jsonCache = await loadRegionsFromJsonCache();
+
+    if (jsonCache && jsonCache.length > 0) {
+      regions.value = jsonCache;
+      updateProgress(jsonCache.length, jsonCache.length, 'Datos cargados desde caché JSON');
+      isLoading.value = false;
+      return;
+    }
+
     const cachedData = await loadCacheFromStorage();
 
     if (cachedData && cachedData.length > 0) {
