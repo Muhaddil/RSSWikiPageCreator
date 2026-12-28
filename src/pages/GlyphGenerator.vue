@@ -460,11 +460,7 @@ watch(selectedRegionKey, () => {
   margin: 2rem auto;
   box-shadow: 0 20px 50px rgb(0 0 0 / 15%);
   color: var(--text-primary);
-  font-family:
-    'Montserrat',
-    -apple-system,
-    BlinkMacSystemFont,
-    sans-serif;
+  font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
   overflow: hidden;
   animation: cardEntrance 0.6s ease-out;
   transition:

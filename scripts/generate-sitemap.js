@@ -58,7 +58,7 @@ function getLatestDateFromGit(filePath) {
     if (stdout && /^\d{4}-\d{2}-\d{2}$/.test(stdout)) {
       return new Date(stdout);
     }
-  } catch (error) {
+  } catch {
     // Ignorar
   }
 
@@ -69,7 +69,7 @@ function getLatestDateFromStats(filePath) {
   try {
     const stats = fs.statSync(filePath);
     return stats.mtime;
-  } catch (error) {
+  } catch {
     return null;
   }
 }
@@ -172,12 +172,12 @@ function getFileLastModifiedDate(htmlFileName) {
       const htmlPath = path.join(process.cwd(), htmlFileName);
       const statsDate = getLatestDateFromStats(htmlPath);
       if (statsDate) latestDate = statsDate;
-    } catch (error) {
+    } catch {
       // Ignorar
     }
   }
 
-  // 4. 
+  // 4.
   if (latestDate.getTime() === 0) {
     latestDate = new Date();
   }

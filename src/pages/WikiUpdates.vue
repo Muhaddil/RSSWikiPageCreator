@@ -213,9 +213,7 @@ const formatDateSpanish = (timestamp: string) => {
             <h2 class="panel-title">Información de Actualizaciones</h2>
           </template>
           <div class="panel-content">
-            <p>
-              Total de cambios recientes: <strong>{{ updates.length }}</strong>
-            </p>
+            <p>Total de cambios recientes: <strong>{{ updates.length }}</strong></p>
             <p class="update-info mt-2">Actualizado: {{ new Date().toLocaleString('es-ES') }}</p>
           </div>
         </Panel>

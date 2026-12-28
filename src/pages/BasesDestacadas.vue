@@ -80,7 +80,7 @@ const bases = ref([
 const isModalOpen = ref(false);
 const modalImage = ref('');
 const screenWidth = ref(window.innerWidth);
-let resizeTimeout: NodeJS.Timeout | null = null;
+let resizeTimeout: ReturnType<typeof setTimeout> | null = null;
 
 const updateScreenWidth = () => {
   const newWidth = window.innerWidth;

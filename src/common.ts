@@ -906,11 +906,7 @@ import { usePageDataStore } from './stores/pageData';
 //  * @param {boolean} [outputRaw=false] - If true, returns the raw parsed value without formatting.
 //  * @returns {string|number} - The parsed number, formatted with commas and the specified number of decimal places (if decimals is non-null), or the raw parsed value (if outputRaw is true).
 //  */
-export function getNumber(
-  number: string,
-  decimals: number | undefined = undefined,
-  outputRaw: boolean = false
-): number | string {
+export function getNumber(number: string, decimals?: number, outputRaw: boolean = false): number | string {
   const raw = parseFloat(number.replaceAll(',', ''));
   const decimalNumber = parseInt(String(decimals));
   const output = (() => {
@@ -1354,11 +1350,7 @@ export function hashPageData() {
 }
 
 // // TODO: rename this function when the old one (numberError) is not used anymore
-export function numberErrorComponent(
-  value: string,
-  decimals: number | undefined = undefined,
-  outputRaw: boolean = false
-) {
+export function numberErrorComponent(value: string, decimals?: number, outputRaw: boolean = false) {
   const number = getNumber(value, decimals, outputRaw);
   const allowedSymbols = ['+', '-'];
   return number || !value || allowedSymbols.includes(value) ? '' : 'Sólo debe contener números';

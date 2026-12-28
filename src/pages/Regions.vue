@@ -188,7 +188,7 @@ const processQueryQueue = async () => {
   }
 };
 
-const queueQuery = <T,>(id: string, execute: () => Promise<T>, priority = 0): Promise<T> => {
+const queueQuery = <T>(id: string, execute: () => Promise<T>, priority = 0): Promise<T> => {
   return new Promise((resolve, reject) => {
     const cacheKey = `query-${id}`;
     const cached = queryCache.get(cacheKey);
@@ -630,9 +630,7 @@ function translateRegionName(name: string): string {
             <h2 class="panel-title">Información de las regiones</h2>
           </template>
           <div class="panel-content">
-            <p>
-              Total de regiones registradas: <strong>{{ regions.length }}</strong>
-            </p>
+            <p>Total de regiones registradas: <strong>{{ regions.length }}</strong></p>
             <p class="security-level mt-2">
               Nivel de seguridad:
               <Tag

@@ -52,9 +52,7 @@ const formattedExocraftTable = computed(() => {
   <div>| planet = {{ planet }}</div>
   <div>| moon = {{ moon }}</div>
   <div>| axes = {{ axes }}</div>
-  <div>
-    | coordinates = <WikiTemplate template-name="Glyphs2Coords">{{ glyphs }}</WikiTemplate>
-  </div>
+  <div>| coordinates = <WikiTemplate template-name="Glyphs2Coords">{{ glyphs }}</WikiTemplate></div>
   <div>| suited = {{ formattedExocraftTable }}</div>
   <div>| civilized = {{ civilized }}</div>
   <div>| researchteam = {{ researchteam2 }}</div>

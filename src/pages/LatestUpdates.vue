@@ -140,7 +140,7 @@ const cleanWikitext = (text: string): string => {
   text = text.replace(/'''/g, '');
   text = text.replace(/''/g, '');
 
-  text = text.replace(/\[\[([^\|\]]+)\|([^\]]+)\]\]/g, '$2');
+  text = text.replace(/\[\[([^|\]]+)\|([^\]]+)\]\]/g, '$2');
   text = text.replace(/\[\[([^\]]+)\]\]/g, '$1');
 
   text = text.replace(/<br\s*\/?>/gi, '\n');
@@ -305,9 +305,7 @@ const closeFixesDialog = (version: string) => {
             <h2 class="panel-title">Historial de Actualizaciones</h2>
           </template>
           <div class="panel-content">
-            <p>
-              Total de actualizaciones recientes: <strong>{{ newsItems.length }}</strong>
-            </p>
+            <p>Total de actualizaciones recientes: <strong>{{ newsItems.length }}</strong></p>
             <!-- <p class="update-info">Última actualización: {{ new Date().toLocaleDateString('es-ES') }}</p> -->
             <p class="update-info">Última actualización: {{ lastUpdateDate }}</p>
           </div>

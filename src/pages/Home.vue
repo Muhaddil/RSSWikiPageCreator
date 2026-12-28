@@ -316,7 +316,7 @@ watch(isSimplifiedMode, (newVal) => {
   }
 });
 
-const hoverTimers = new Map<string, NodeJS.Timeout>();
+const hoverTimers = new Map<string, ReturnType<typeof setTimeout>>();
 
 function scrollToNextSection() {
   const featuresSection = document.querySelector('.features-section');

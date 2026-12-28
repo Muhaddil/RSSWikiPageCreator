@@ -47,7 +47,7 @@ const onUpload = (event: any) => {
 };
 
 const screenWidth = ref(window.innerWidth);
-let resizeTimeout: NodeJS.Timeout | null = null;
+let resizeTimeout: ReturnType<typeof setTimeout> | null = null;
 
 /* ---------------------------------------------------------------------- */
 /*  Realistic 3D tilt + glare                                             */

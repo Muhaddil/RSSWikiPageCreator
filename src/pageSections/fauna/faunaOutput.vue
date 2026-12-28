@@ -76,9 +76,7 @@ const combinedHeight = computed(() => {
   <div>| system = {{ system }}</div>
   <div>| planet = {{ planet }}</div>
   <div>| moon = {{ moon }}</div>
-  <div>
-    | coordinates = <WikiTemplate template-name="Glyphs2Coords">{{ glyphs }}</WikiTemplate>
-  </div>
+  <div>| coordinates = <WikiTemplate template-name="Glyphs2Coords">{{ glyphs }}</WikiTemplate></div>
   <div>| hemisphere = {{ hemisphere }}</div>
   <div>| rarity = {{ rarity }}</div>
   <div>| ecosystem = {{ ecosystem }}</div>

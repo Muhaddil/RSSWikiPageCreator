@@ -172,18 +172,14 @@ const main = async () => {
   const allRegions = await fetchAllRegions();
   console.log(`Total de regiones encontradas: ${allRegions.length}`);
 
-  const filteredRegions = allRegions.filter((region) =>
-    ALLOWED_NAMES.some((name) => region.Region.includes(name))
-  );
+  const filteredRegions = allRegions.filter((region) => ALLOWED_NAMES.some((name) => region.Region.includes(name)));
   console.log(`Regiones permitidas (filtradas): ${filteredRegions.length}\n`);
 
   const enrichedRegions = [];
 
   for (let i = 0; i < filteredRegions.length; i++) {
     const region = filteredRegions[i];
-    console.log(
-      `[${i + 1}/${filteredRegions.length}] Procesando ${region.Region}...`
-    );
+    console.log(`[${i + 1}/${filteredRegions.length}] Procesando ${region.Region}...`);
 
     let imageUrl = null;
     try {

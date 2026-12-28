@@ -104,9 +104,7 @@ const {
   <br />
   <br />
   <br />
-  <div>
-    &lt;!-- <strong>Entrada al sistema para {{ name }}</strong> --&gt;
-  </div>
+  <div>&lt;!-- <strong>Entrada al sistema para {{ name }}</strong> --&gt;</div>
   <div>
     &lt;!-- | [[File:{{ image || 'nmsMisc_NotAvailable.png' }}|150px]] || [[{{ system }}]] || {{ roomNumber }} ||
     {{ derelictEnemies }} || &#123;&#123;gl/Small|{{ glyphs }}&#125;&#125; || &#123;&#123;Profile|{{

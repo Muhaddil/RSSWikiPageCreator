@@ -631,18 +631,10 @@ function getGlyphs(coordinates: string): string {
             <h2 class="panel-title">Estadísticas</h2>
           </template>
           <div class="panel-content">
-            <p>
-              🌐 Sistemas totales: <strong>{{ systems.length }}</strong>
-            </p>
-            <p>
-              🔍 Filtrados: <strong>{{ filtered.length }}</strong>
-            </p>
-            <p>
-              🪐 Galaxias: <strong>{{ uniqueGalaxies.length }}</strong>
-            </p>
-            <p>
-              👤 Usuarios únicos: <strong>{{ uniqueUsers.length }}</strong>
-            </p>
+            <p>🌐 Sistemas totales: <strong>{{ systems.length }}</strong></p>
+            <p>🔍 Filtrados: <strong>{{ filtered.length }}</strong></p>
+            <p>🪐 Galaxias: <strong>{{ uniqueGalaxies.length }}</strong></p>
+            <p>👤 Usuarios únicos: <strong>{{ uniqueUsers.length }}</strong></p>
             <p v-if="wikiSearchResults.size > 0">
               📄 Con texto encontrado: <strong>{{ wikiSearchResults.size }}</strong>
             </p>

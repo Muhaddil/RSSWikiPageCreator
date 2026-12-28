@@ -1429,7 +1429,7 @@ const groupedEvents = computed(() => {
   margin-left: 0.2rem;
 }
 
-@media (width <=768px) {
+@media (width <= 768px) {
   .header-content {
     flex-direction: column;
     align-items: flex-start;

@@ -364,7 +364,7 @@ export const usePageDataStore = defineStore('pageData', {
       this.outputContent = content;
     },
     initStore() {
-      this.getRelease();
+      void this.getRelease();
       this.applyDefaults();
     },
     async getRelease() {
@@ -390,7 +390,7 @@ export const usePageDataStore = defineStore('pageData', {
     resetStore() {
       this.$patch(structuredClone(defaultState));
       // waiting for the DOM to update before changing the state again
-      nextTick(() => {
+      void nextTick(() => {
         emitGlobalEvent('reset');
         this.initStore();
       });
